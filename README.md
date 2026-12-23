@@ -1,2 +1,13 @@
-# Escape-The-Mine
-A browser-based mini-game built with HTML, CSS, and JavaScript. Players control a character using touch-friendly directional controls to navigate the grid, collect stars, and avoid hidden mines. Designed with a responsive layout and optimized for mobile devices, this project demonstrates DOM manipulation, basic game logic, and smooth UI.
+# Escape The Mine
+
+A browser mini game built with HTML, CSS and JavaScript. Move through the grid with touch friendly controls, collect stars and avoid the hidden mines.
+
+## Features
+
+- Grid based gameplay with DOM manipulation
+- Touch and keyboard controls
+- Responsive, mobile first layout
+
+## Run locally
+
+Open `index.html` in a browser.
